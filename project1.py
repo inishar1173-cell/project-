@@ -1,0 +1,5 @@
+print("siraj:born 11/5/1999")
+print("priyanka:born 31/1/2000")
+print("kumar:born 20/5/1092")
+print("woichester sauce:born 600bc")
+print("harry patel:born 19bc")
